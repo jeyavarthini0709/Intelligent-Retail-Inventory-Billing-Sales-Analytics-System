@@ -1,0 +1,68 @@
+[
+    {
+        "type": "standard",
+        "sku": "P101",
+        "name": "mouse pad",
+        "price": 299.0,
+        "stock": 23
+    },
+    {
+        "type": "physical",
+        "sku": "P201",
+        "name": "office chair",
+        "price": 2500.0,
+        "stock": 25,
+        "weight": 2.5
+    },
+    {
+        "type": "digital",
+        "sku": "P301",
+        "name": "python E-book",
+        "price": 299.0,
+        "stock": 17
+    },
+    {
+        "type": "standard",
+        "sku": "P102",
+        "name": "wireless mouse",
+        "price": 499.0,
+        "stock": 5
+    },
+    {
+        "type": "physical",
+        "sku": "P202",
+        "name": "study table",
+        "price": 4500.0,
+        "stock": 12,
+        "weight": 2.5
+    },
+    {
+        "type": "digital",
+        "sku": "P302",
+        "name": "Software License",
+        "price": 999.0,
+        "stock": 15
+    },
+    {
+        "type": "standard",
+        "sku": "P103",
+        "name": "Bluetooth speaker",
+        "price": 1499.0,
+        "stock": 11
+    },
+    {
+        "type": "physical",
+        "sku": "P203",
+        "name": "Laptop bag",
+        "price": 899.0,
+        "stock": 10,
+        "weight": 1.2
+    },
+    {
+        "type": "digital",
+        "sku": "P303",
+        "name": "python programming course",
+        "price": 1999.0,
+        "stock": 14
+    }
+]
